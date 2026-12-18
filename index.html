@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Echo Runner | Cyber Maze</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="game-container">
+
+        <header>
+            <div class="logo">ECHO<span>RUNNER</span></div>
+            <p>ESCAPE THE LOOP. SURVIVE THE SYSTEM.</p>
+        </header>
+
+        <section class="game-info">
+
+            <div class="stat">
+                <span>LEVEL</span>
+                <strong id="levelDisplay">01</strong>
+            </div>
+
+            <div class="stat">
+                <span>ENERGY</span>
+                <strong id="energyDisplay">0/5</strong>
+            </div>
+
+            <div class="stat">
+                <span>LIVES</span>
+                <strong id="livesDisplay">♥ ♥ ♥</strong>
+            </div>
+
+            <div class="stat">
+                <span>TIME</span>
+                <strong id="timerDisplay">90s</strong>
+            </div>
+
+        </section>
+
+        <div class="canvas-wrapper">
+            <canvas id="gameCanvas" width="800" height="500"></canvas>
+
+            <div id="overlay" class="overlay">
+                <h2 id="overlayTitle">ECHO RUNNER</h2>
+                <p id="overlayMessage">
+                    Collect energy crystals and escape the maze.
+                </p>
+                <button id="overlayButton">START GAME</button>
+            </div>
+        </div>
+
+        <div class="controls">
+            <p>MOVE: WASD / ARROW KEYS</p>
+            <p>RESTART: R</p>
+            <p>PAUSE: P</p>
+        </div>
+
+        <footer>
+            <span>VERSION 1.0</span>
+            <span>BUILT WITH HTML5 + JAVASCRIPT</span>
+        </footer>
+
+    </main>
+
+    <script src="game.js"></script>
+
+</body>
+</html>
